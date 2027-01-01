@@ -1,0 +1,6 @@
+{
+  "uuid": "bubble-focus@local",
+  "name": "Bubble Focus",
+  "description": "Smooth window switching with bubble and slide animations",
+  "shell-version": ["51"]
+}
